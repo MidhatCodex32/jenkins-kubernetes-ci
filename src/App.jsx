@@ -1,4 +1,4 @@
-import { useState } from 'react';
+﻿import { useState } from 'react';
 import { increment, decrement, reset } from './counter.js';
 
 function App() {
@@ -9,7 +9,7 @@ function App() {
       <h1>Jenkins CI/CD Pipeline</h1>
       <h2>React Sample Application</h2>
 
-      <p>Developed by Syed Mujahid</p>
+      <p>Developed by Midhat</p>
 
       <h1>{count}</h1>
 
